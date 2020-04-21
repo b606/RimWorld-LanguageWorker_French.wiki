@@ -21,8 +21,13 @@
 
 [[images/Caravan-TraderShio-v1.0.1.png]]
 
-- Les titres des quêtes sont dans la bonne casse
+- Les titres des quêtes sont dans la bonne casse. (le troisième erreur ici est aussi dans les todo)
 
 [[images/QuestTitle-v1.0.1.png]]
+
+### Derniers rapports de test
+
+- 21 avril 2020. Test sur les noms (colony tribal, make colony, quests, incident map, trader ships, battle royale).
+https://htmlpreview.github.io/?https://github.com/b606/RimWorld-LanguageWorker_French/blob/master/LanguageWorker_French_Mod/doc/TestReport.html
 
 
