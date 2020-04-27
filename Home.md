@@ -1,8 +1,14 @@
 ### Aperçu des modifications apportées
 
+#### Résumé des corrections les plus notables
+- v1.0.2. Correction des genres masculins/féminins des espèces d'animaux, un bug très gênant à lire dans les rapports de combat depuis RimWorld 1.1. Chaque animal sauvage reçoit correctement un nom en fonction de son genre.
+- v1.0.1. Correction des titres et des noms affichés : les sites sur la planète, les noms des lieux et villages, les noms des personnages, les objets d'arts et enfin, les noms des factions et marchands.
+- v1.0.0. Correction des élisions occultées par les nouveaux tags de couleur sur les noms.
+
+[[images/PawnKind.Label-v1.0.2.png]]
+
 #### Version 1.0.0
 - Correction des élisions occultées par les nouveaux tags de couleur sur les noms.
-- Reste à faire : correction des genres masculins/féminins des espèces d'animaux. Pour l'instant, le jeu est codé en "genderless" dans une partie des textes.
 
 [[images/Elision-v1.0.0.png]]
 
@@ -24,6 +30,11 @@
 - Les titres des quêtes sont dans la bonne casse. (le troisième erreur ici est aussi dans les todo)
 
 [[images/QuestTitle-v1.0.1.png]]
+
+#### Version 1.0.2
+- Correction des genres masculins/féminins des espèces d'animaux, un bug très gênant à lire dans les rapports de combat depuis RimWorld 1.1. Chaque animal sauvage reçoit correctement un nom en fonction de son genre.
+
+[[images/PawnKind.Label-v1.0.2.png]]
 
 ### Derniers rapports de test
 
