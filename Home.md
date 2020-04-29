@@ -1,6 +1,7 @@
 ### Aperçu des modifications apportées
 
 #### Résumé des corrections les plus notables
+- v1.0.3. Correction des genres grammaticaux des espèces d'animaux qui sont soit toujours au féminin (ex. une tortue mâle, une gazelle mâle, etc.) ou toujours au masculin (ex. un grizzly femelle etc.). La liste complète est donnée ci-dessous.
 - v1.0.2. Correction des genres masculins/féminins des espèces d'animaux, un bug très gênant à lire dans les rapports de combat depuis RimWorld 1.1. Chaque animal sauvage reçoit correctement un nom en fonction de son genre.
 - v1.0.1. Correction des titres et des noms affichés : les sites sur la planète, les noms des lieux et villages, les noms des personnages, les objets d'arts et enfin, les noms des factions et marchands.
 - v1.0.0. Correction des élisions occultées par les nouveaux tags de couleur sur les noms.
@@ -33,8 +34,16 @@
 
 #### Version 1.0.2
 - Correction des genres masculins/féminins des espèces d'animaux, un bug très gênant à lire dans les rapports de combat depuis RimWorld 1.1. Chaque animal sauvage reçoit correctement un nom en fonction de son genre.
+EDIT: depuis la version de RimWorld 1.1.2618, c'est corrigé dans le jeu Vanilla.
 
 [[images/PawnKind.Label-v1.0.2.png]]
+
+#### Version 1.0.3
+- Correction des genres grammaticaux des espèces d'animaux qui sont soit toujours au féminin (ex. une tortue mâle, une gazelle mâle etc. au lieu de le tortue ou le gazelle) ou toujours au masculin (ex. un grizzly femelle etc.)
+- PawnKind toujours au féminin en français : Boomalope, Gazelle, Megaspider, Ostrich, Tortoise.
+- PawnKind toujours au masculin en français : Alphabeaver, Bear_Grizzly, Boomrat, Capybara, Caribou, Cassowary, Chinchilla, Cobra, Cougar, Dromedary, Elk, Emu, Fox_Fennec, GuineaPig, Husky, Iguana, LabradorRetriever, Lynx, Megascarab, Megasloth, Muffalo, Raccoon, Rhinoceros, Spelopede, Squirrel, Thrumbo, Warg, YorkshireTerrier.
+
+[[images/AnimalEpicene-1.0.3.png]]
 
 ### Derniers rapports de test
 
