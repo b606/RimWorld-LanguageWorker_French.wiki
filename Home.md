@@ -12,7 +12,6 @@
     et correction de certains d'entre eux dans la traduction RimWorld-fr.
 
 [[images/Plurals-1.1.0.png]]
-[[clip-1.1.0-svg.webm]]
 
 - v1.1.0-beta. Le mod paramètre automatiquement le module de traitement pour le langage français (languageWorkerClass). Il n'y a plus besoin de toucher au fichier LanguageInfo.xml du langage. Il y a maintenant une image preview dans l'onglet de sélection de mods.
 - v1.0.3. Correction des genres grammaticaux des espèces d'animaux qui sont soit toujours au féminin (ex. une tortue mâle, une gazelle mâle, etc.) ou toujours au masculin (ex. un grizzly femelle etc.). La liste complète est donnée ci-dessous.
