@@ -1,10 +1,19 @@
 ### Aperçu des modifications apportées
 
 #### Résumé des corrections les plus notables
+
+- v1.1.0. Grosse mise à jour sur les pluriels, les genres des objets et les tags de traduction.
+ -- Corrections pour fixer le genre des mots considérés neutre en anglais (patchs des RulesForDef et 
+    RulesForBodyPartRecord). Plusieurs marqueurs "x_possessive" sont donc fonctionnels pour les traducteurs de
+    RimWorld-fr, au lieu de "son/sa" (ou "le/la") jusqu'ici.
+  - Les labels toujours au pluriel sont détectés. Comme il se doit, ils se résoudront en "ses" pour les tags 
+   "x_possessive", "les x" pour "x_definite" et "des x" pour "x_indefinite".
+  - Développement complet de la fonction de pluralisation pour presque tous les labels dans le jeu (1555 labels),
+    et correction de certains d'entre eux dans la traduction RimWorld-fr.
+
+[[images/Plurals-1.1.0.png]]
+
 - v1.1.0-beta. Le mod paramètre automatiquement le module de traitement pour le langage français (languageWorkerClass). Il n'y a plus besoin de toucher au fichier LanguageInfo.xml du langage. Il y a maintenant une image preview dans l'onglet de sélection de mods.
-
-[[images/Preview-1.1.0.png]]
-
 - v1.0.3. Correction des genres grammaticaux des espèces d'animaux qui sont soit toujours au féminin (ex. une tortue mâle, une gazelle mâle, etc.) ou toujours au masculin (ex. un grizzly femelle etc.). La liste complète est donnée ci-dessous.
 - v1.0.2. Correction des genres masculins/féminins des espèces d'animaux, un bug très gênant à lire dans les rapports de combat depuis RimWorld 1.1. Chaque animal sauvage reçoit correctement un nom en fonction de son genre.
 - v1.0.1. Correction des titres et des noms affichés : les sites sur la planète, les noms des lieux et villages, les noms des personnages, les objets d'arts et enfin, les noms des factions et marchands.
@@ -53,8 +62,21 @@ EDIT: depuis la version de RimWorld 1.1.2618, c'est corrigé dans le jeu Vanilla
 [[images/Preview-1.1.0.png]]
 
 ### Derniers rapports de test
+(colony tribal, make colony, quests, incident map, trader ships, battle royale).
 
-- 21 avril 2020. Test sur les noms (colony tribal, make colony, quests, incident map, trader ships, battle royale).
+- 4 mai 2020. Test sur les pluriels.
+https://htmlpreview.github.io/?https://github.com/b606/RimWorld-LanguageWorker_French/blob/master/Archives/doc/TestReport-Pluralize.html
+
+- 4 mai 2020. Test sur les patchs, révélant le problème des pluriels.
+https://htmlpreview.github.io/?https://github.com/b606/RimWorld-LanguageWorker_French/blob/master/Archives/doc/TestReport-RulesPatch.html
+
+- 24 avril 2020. Test sur les noms de factions.
+https://htmlpreview.github.io/?https://github.com/b606/RimWorld-LanguageWorker_French/blob/master/Archives/doc/TestReport-FactionName.html
+
+- 23 avril 2020. Test sur les noms d'objets d'arts.
+https://htmlpreview.github.io/?https://github.com/b606/RimWorld-LanguageWorker_French/blob/master/Archives/doc/TestReport-ArtNames.html
+
+- 21 avril 2020. Test sur les noms.
 https://htmlpreview.github.io/?https://github.com/b606/RimWorld-LanguageWorker_French/blob/master/Archives/doc/TestReport.html
 
 
