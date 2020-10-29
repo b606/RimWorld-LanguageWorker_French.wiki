@@ -2,12 +2,16 @@
 
 #### Résumé des corrections les plus notables
 
+#### Version 1.2.x
+- v1.2.1. Correction des élisions "(à|À) le(s?) " séparées par un tag de couleur de texte.
+
 - v1.2.0. Mise-à-jour vers la version 1.2 de RimWorld. Les prénoms commençant par 'H' ou les prénoms courts
     (fixés à moins de 5 caractères) débutant par une voyelle n'ont pas d'élision.
     Ex. "le chapeau de Anne" ou "le chapeau de Hector" au lieu de "le chapeau d'Anne" ou
     "le chapeau d'Hector". Sinon, on devrait avoir des textes similaires à "le chapeau
     d'Alexandre"
 
+#### Version 1.1.0
 - v1.1.0. Grosse mise à jour sur les pluriels, les genres des objets et les tags de traduction.
  -- Corrections pour fixer le genre des mots considérés neutre en anglais (patchs des RulesForDef et 
     RulesForBodyPartRecord). Plusieurs marqueurs "x_possessive" sont donc fonctionnels pour les traducteurs de
